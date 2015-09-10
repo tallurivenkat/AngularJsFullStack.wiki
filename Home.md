@@ -58,7 +58,6 @@ Gruntfile.js ................... Grunt build file
 /dist .......................... distributable version of app built using grunt and Gruntfile.js
 /bower_component................ 3rd party libraries managed by bower
 /node_modules .................. npm managed libraries used by grunt
-
 Getting Started
 
 Prerequisites: Node, Grunt, Yeoman, and Bower. Once Node is installed, do:
