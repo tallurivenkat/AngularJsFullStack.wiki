@@ -21,6 +21,7 @@ Directory Layout
 
 All subgenerators prompt the user to specify where to save the new files. Thus you can create any directory structure you desire, including nesting. The generator will create a handful of files in the root of your project including index.html, app.js, and app.less. You determine how the rest of the project will be structured.
 In this example, the user has chosen to group the app into an admin folder, a search folder, and a service folder.
+<code>
 app.less ....................... main app-wide styles
 app.js ......................... angular module initialization and route setup
 index.html ..................... main HTML file
@@ -59,7 +60,7 @@ Gruntfile.js ................... Grunt build file
 /bower_component................ 3rd party libraries managed by bower
 /node_modules .................. npm managed libraries used by grunt
 Getting Started
-
+</code>
 Prerequisites: Node, Grunt, Yeoman, and Bower. Once Node is installed, do:
 npm install -g grunt-cli yo bower
 Next, install this generator:
