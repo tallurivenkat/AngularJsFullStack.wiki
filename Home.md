@@ -1,6 +1,6 @@
 Welcome to the AngularJs wiki!
 
-<div class="content-view source-view"><div class="markup-content markup"><h1>cobalt angular generator</h1>
+<div class="content-view source-view"><div class="markup-content markup"><h1>angular generator</h1>
 <blockquote><p>based on generator-cg-angular</p>
 </blockquote><h2>TODO:</h2>
 <ul>
